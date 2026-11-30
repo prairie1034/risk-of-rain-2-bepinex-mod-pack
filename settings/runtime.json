@@ -1,0 +1,13 @@
+{
+  "package": "Risk of Rain 2 BepInEx Pack",
+  "version": "v3.1.6",
+  "buildId": "9b5b952c",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
